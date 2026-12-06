@@ -2,14 +2,14 @@
 <!--
   Every indexable page served under https://zipanguludev.github.io/, including the
   project sites published from other repositories (numberpuzzle-landing,
-  rivierarush-landing). GitHub Pages only honours robots.txt at the host root, so
+  rivierarush-landing, lanternpeak-landing). GitHub Pages only honours robots.txt at the host root, so
   this file is the sitemap for the whole host: add new pages of those sites here.
   Apps with their own domain (counterautomate.com, witsagora.com, cartnap.com)
   keep their own sitemap on that domain.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://zipanguludev.github.io/</loc><lastmod>2026-10-10</lastmod></url>
+  <url><loc>https://zipanguludev.github.io/</loc><lastmod>2026-12-06</lastmod></url>
 
   <!-- Operandi (repo numberpuzzle-landing) -->
   <url><loc>https://zipanguludev.github.io/numberpuzzle-landing/</loc><lastmod>2026-08-25</lastmod></url>
@@ -31,4 +31,20 @@
   </url>
   <url><loc>https://zipanguludev.github.io/rivierarush-landing/privacy-policy.html</loc><lastmod>2026-10-11</lastmod></url>
   <url><loc>https://zipanguludev.github.io/rivierarush-landing/privacy-policy.it.html</loc><lastmod>2026-10-11</lastmod></url>
+
+  <!-- Lantern Peak (repo lanternpeak-landing) -->
+  <url>
+    <loc>https://zipanguludev.github.io/lanternpeak-landing/</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zipanguludev.github.io/lanternpeak-landing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zipanguludev.github.io/lanternpeak-landing/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zipanguludev.github.io/lanternpeak-landing/"/>
+  </url>
+  <url>
+    <loc>https://zipanguludev.github.io/lanternpeak-landing/it/</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://zipanguludev.github.io/lanternpeak-landing/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://zipanguludev.github.io/lanternpeak-landing/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://zipanguludev.github.io/lanternpeak-landing/"/>
+  </url>
+  <url><loc>https://zipanguludev.github.io/lanternpeak-landing/privacy-policy.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://zipanguludev.github.io/lanternpeak-landing/privacy-policy.it.html</loc><lastmod>2026-12-06</lastmod></url>
 </urlset>
