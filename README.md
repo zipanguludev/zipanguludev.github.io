@@ -15,7 +15,7 @@ Each app has its own landing site in a separate repository; this page only links
 
 Plain static HTML, no build step: edit `index.html` and push to `main`.
 
-Assets: app icons and store badges in `assets/`, `og-image.png` is the social preview (1200x630).
+Assets: app icons and store badges in `assets/`, `og-image.jpg` is the social preview (1200x630, all the apps): when it changes, give it a new name, because chats and social networks keep the old one by its address.
 `app-ads.txt` must stay at the root (used for ad network verification).
 
 ## Search Console
